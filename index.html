@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Saatçi</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Saatçi</h1>
+
+<div class="header-buttons">
+
+<button onclick="openForm('login')">Giriş Yap - Üye Ol</Ol></button>
+
+<button onclick="openForm('cart')">Sepetim</button>
+
+</div>
+
+</header>
+
+<main>
+
+<section class="products">
+
+<div class="product">
+
+<h3>Klasik Saat</h3>
+
+<p>Fiyat: 3.500₺</p>
+
+<button onclick="addToCart('Klasik Saat', 3.500)">Sepete Ekle</button>
+
+</div>
+
+<div class="product">
+
+<h3>Spor Saat</h3>
+
+<p>Fiyat: 4.700₺</p>
+
+<button onclick="addToCart('Spor Saat', 4.700)">Sepete Ekle</button>
+
+</div>
+
+</section>
+
+</main>
+
+<div id="login-form" class="form-popup">
+
+<form method="post" action="register.php">
+
+<h2>Kayıt Ol</h2>
+
+<label>Ad Soyadınız:</label>
+
+<input type="text" name="name" required>
+
+<label>Doğum Tarihiniz:</label>
+
+<input type="date" name="dob" required>
+
+<label>Cinsiyetiz:</label>
+
+<select name="gender" required>
+
+<option value="Erkek">Erkek</option>
+
+<option value="Kadın">Kadın</option>
+
+</select>
+
+<label>Yaşadığınız İl:</label>
+
+<input type="text" name="city" required>
+
+<button type="submit">Kaydet</button>
+
+<button type="button" onclick="closeForm()">Kapat</button>
+
+</form>
+
+</div>
+
+<div id="cart-form" class="form-popup">
+
+<h2>Sepetim</h2>
+
+<ul id="cart-items"></ul>
+
+<button type="button" onclick="closeForm()">Kapat</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
